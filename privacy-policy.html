@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FadeCast by PlaceWright — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      line-height: 1.68;
+      color: #1e293b;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e2e8f0; background: #0f172a; }
+      h1, h2 { color: #f8fafc; }
+      .meta, footer { color: #94a3b8; }
+      nav a { color: #93c5fd; }
+      .callout { background: #1e293b; border-color: #334155; }
+      code { background: #1e293b; color: #f8fafc; }
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid #cbd5e1; }
+    nav a { color: #1d4ed8; text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    h1 { color: #0f172a; margin-bottom: 6px; font-size: 1.85rem; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { color: #0f172a; margin-top: 28px; margin-bottom: 8px; font-size: 1.15rem; }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+    .callout { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; margin: 18px 0; }
+    a { color: #2563eb; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #cbd5e1; font-size: 0.85rem; color: #64748b; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Use (EULA)</a>
+    <a href="./support.html">Support</a>
+    <a href="./delete-your-data.html">Delete Your Data</a>
+  </nav>
+
+  <h1>FadeCast <span style="font-weight: 500; font-size: 0.72em; color: #64748b;">by PlaceWright</span> — Privacy Policy</h1>
+  <div class="meta">Effective Date: December 28, 2026 &middot; Application: FadeCast by PlaceWright (<code>dev.leandrop0x.screenshotmarkup</code> / <code>com.placewright.fadecast.mac</code> / <code>PlaceWright.FadeCast</code>) &middot; Made by LRP / Consilio</div>
+
+  <div class="callout">
+    FadeCast by PlaceWright is a local-first screenshot fade-markup, live screen telestrator, and walkthrough video studio. It is built so that your captures, markups, and recordings stay yours.
+  </div>
+
+  <h2>1. No Account, No Tracking, No Servers of Ours</h2>
+  <p>FadeCast requires no account and has no sign-up. It contains no advertising SDKs, no tracking pixels, and no analytics beacons. We operate no developer servers for your files: nothing you capture, annotate, record, or export in FadeCast is sent to us, and we cannot see it.</p>
+
+  <h2>2. Your Work Lives Locally in Two Clean Folders</h2>
+  <p>All screenshot capture, lossless background fading (0%–99%), vector annotations (pen, highlighter, shapes, blur/pixelate/redact, numbered callouts, spotlight/magnifier), long scrolling capture stitching, live screen recording, telestration, webcam picture-in-picture, and Video Studio trimming, reframing, and captioning run <strong>100% locally on your device</strong>.</p>
+  <ul>
+    <li><strong>Working Library (Editable <code>.fadecast</code> Projects):</strong> Stored locally inside the app's private working library (<code>fadecast_library/</code>) as open ZIP archives (<code>source.png</code> + <code>markup.json</code>) so you can re-edit marks and fade levels anytime without cluttering your gallery.</li>
+    <li><strong>Output Folder (Finished Exports):</strong> Finished PNG, JPEG, PDF, and MP4 exports are saved only to the public folder you choose (such as <code>Pictures/FadeCast</code>, <code>Movies/FadeCast</code>, <code>Download/FadeCast</code>, or a custom folder).</li>
+    <li><strong>Local Personalization Name:</strong> The first and last name you enter to personalize your studio header is stored strictly in local device preferences and is never transmitted anywhere.</li>
+  </ul>
+
+  <h2>3. Optional Sync Goes Only to Your Own Folder</h2>
+  <p>Multi-device sync is <strong>strictly optional and OFF by default</strong>. If you choose to connect a folder through your operating system's folder picker (Android Storage Access Framework, macOS Finder, or Windows File Explorer — for example inside your own Google Drive, Dropbox, OneDrive, iCloud Drive, or Nextcloud folder):</p>
+  <ul>
+    <li>FadeCast reads and writes <strong>only inside the single folder you explicitly select</strong>. It cannot browse or access unrelated files in your cloud storage.</li>
+    <li>Only lightweight editable <code>.fadecast</code> working projects and your store-signed proof of purchase (<code>fadecast_entitlement_proof.json</code>) are synced by default. Heavy MP4 video sync stays OFF unless you explicitly enable it.</li>
+    <li>Disconnecting the sync folder inside <strong>FadeCast Files</strong> stops folder syncing immediately.</li>
+  </ul>
+
+  <h2>4. Screen Capture, Overlay, Microphone &amp; Camera Permissions</h2>
+  <ul>
+    <li><strong>Screen Capture (<code>MediaProjection</code> / <code>ScreenCaptureKit</code> / Windows Graphics Capture):</strong> Activated only when you explicitly start a screenshot capture or screen recording. FadeCast never records or inspects your screen silently in the background.</li>
+    <li><strong>Floating Edge Tab &amp; Live Telestrator Overlay:</strong> Used solely to display your local quick-capture edge handle and live drawing strokes over other apps while you annotate or record.</li>
+    <li><strong>Microphone &amp; Camera (Presenter PiP):</strong> Accessed only when you explicitly toggle microphone narration or the presenter webcam inset during a recording. Audio and camera frames are muxed locally into your MP4 file and are never streamed or uploaded.</li>
+    <li><strong>Photos / Media Access:</strong> Used only when you pick screenshots to annotate/stitch or browse and manage your own FadeCast exports inside <em>FadeCast Files</em>.</li>
+  </ul>
+
+  <h2>5. Purchases &amp; Licences (Store-Verified, Zero Server)</h2>
+  <p>Subscriptions and permanent version 1.xx licences are billed and processed exclusively by Google (Google Play Billing), Apple (App Store / Mac App Store via StoreKit 2), or Microsoft (Microsoft Store). We never receive, process, or store your credit card or payment details. Your store-signed proof of purchase is stored locally on your device — and, if you opt into a personal Sync Folder, mirrored there so one purchase can unlock your other devices without any developer server.</p>
+
+  <h2>6. Update Checks</h2>
+  <p>Google Play, Apple App Store, and Microsoft Store builds update exclusively through their respective platform stores and never download compiled executable code outside those stores. Optional direct-download desktop builds (macOS DMG or Windows installer) may check a static, cryptographically signed manifest hosted on GitHub Pages that contains no personal identifier or user content.</p>
+
+  <h2>7. Deleting Your Data</h2>
+  <p>Because we run no servers and hold no copy of your data, deletion is completely under your control. You can delete individual projects, screenshots, or videos inside <em>FadeCast Files</em>, uninstall the app to clear local working storage immediately, and delete your exported or synced files at any time. Step-by-step instructions are available on our <a href="./delete-your-data.html">Delete Your Data</a> page.</p>
+
+  <h2>8. Children</h2>
+  <p>FadeCast by PlaceWright is a professional visual communication and review tool for users 18 and over and is not directed at children.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>If we change this Privacy Policy, we will update this page and its effective date before the change takes effect in the app.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about this Privacy Policy can be sent to <a href="mailto:bydesign@consilio.ltd">bydesign@consilio.ltd</a>.</p>
+
+  <footer>
+    &copy; 2026 Leandro Nicholas Poco. PLACEWRIGHT is a registered trademark of Leandro Nicholas Poco in the Philippines.
+  </footer>
+</body>
+</html>
